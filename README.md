@@ -42,6 +42,16 @@ The latest beta version of DwarfDesk is available from the **Releases** section 
 
 ➡️ **[Download the latest DwarfDesk Beta](https://github.com/pudney-creates/DwarfDesk-Releases/releases/tag/v0.1.0-beta)**
 
+Quick Start
+
+Download the latest DwarfDesk Beta from Releases.
+Extract/install DwarfDesk on Windows.
+Connect your DWARF using Wi-Fi or USB.
+Launch DwarfDesk.
+Start by browsing your sessions and creating a backup.
+
+Beta recommendation: Create a backup before experimenting with restore functionality.
+
 ## Beta testers wanted
 
 DwarfDesk is still under active development.
