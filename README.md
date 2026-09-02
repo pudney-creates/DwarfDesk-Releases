@@ -3,6 +3,7 @@
 **Capture • Manage • Explore**
 <img width="1918" height="1028" alt="image" src="https://github.com/user-attachments/assets/1c8cc95e-7878-4a2a-a458-9807b8c58de5" />
 
+<img width="1024" height="1536" alt="DwarfDesk" src="https://github.com/user-attachments/assets/402fe199-74a9-4a62-8c92-0b41ba3a11a2" />
 
 DwarfDesk is a Windows desktop companion for DWARFLAB smart telescopes.
 
