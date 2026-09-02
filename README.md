@@ -40,7 +40,7 @@ Future support planned
 
 The latest beta version of DwarfDesk is available from the **Releases** section of this repository.
 
-➡️ **Download the latest DwarfDesk Beta**
+➡️ **[Download the latest DwarfDesk Beta](https://github.com/pudney-creates/DwarfDesk-Releases/releases/tag/v0.1.0-beta)**
 
 ## Beta testers wanted
 
